@@ -1,41 +1,46 @@
-# Love Through Time: Analysis of Marriage rates in Germany using Python
+# Love Through Time: Analyzing marriage rates in Germany 
 
 
 ## __Overview__: 
 
-The repository contains a data analysis of marriage rates from 1990 - 2023 across each state in Germany. 
+This Data Analysis is part of the Reasearch Software Engineering Course at University of Potsdam. 
+It focuses on examining marriage rates across German states from 1990 - 2023. 
 
+Questions discussed: 
+
+- How has the number of marriages developed from 1990-2023?
+  
+- In which year was the number of marriages the highest and in which year was it the lowest?
+  
+- Is marriage more common in the East or in the West of Germany?
+
+- Where there more divorces or marriages in this period of time?
 
 ## __Data Description__: 
 
-For this analysis, a data set from the Federal Statistical Office was used. The data set was downloaded in CSV format from the following page https://www-genesis.destatis.de/genesis/online under the "Population" category.
-The data set includes the number of marriages in each federal state from 1990-2023.
+The dataset (Genesis-Tabelle: 12611-0010) can be accessed on [Genesis](https://www-genesis.destatis.de/genesis/online) "Population". It describes the number of marriages across each German state from 1990-2023. 
 
-
-## __Reasearch Questions__
-
-- How has the number of marriages developed from 1990-2023?
-
-- In which year was the number of marriages the highest and in which year was it the lowest?
-
-- Is marriage more common in the East or in the West of Germany?
-
-- Where there more divorces or marriages in this period of time
-
+I have also used another dataset that describes the development of divorce rates from 1990 -2023. 
+This Data Set (Genesis-Tabelle: 12631-0001)is also available on [Genesis](https://www-genesis.destatis.de/genesis/online) under the "Population" section.
 
 ## __Requirements?__
+This Jupyter Notebook file was created using Python 3.12.3. The following packages are required for running this notebook:
 
-This is a Jupyter Notebook file created using Python 3.11.3 The installation of Pandas, Numpy, Matplotlib, and Scipy is necessary.  
+- Pandas
+- NumPy
+- Matplotlib
+- Scipy
 
 ## __Contact Information__
 
 Author: Aleksandra Wroblewska 
 
-E-mail: wroblewska@gmx.com
+E-mail: aleksandra.wroblewska@uni-potsdam.de
 
-## __Citation__ 
+## [Citation](https://gitup.uni-potsdam.de/wroblewska/abgabe1/-/blob/master/CITATION.cff%20?ref_type=heads)
 
-## __License__
+
+## [MIT License](https://gitup.uni-potsdam.de/wroblewska/abgabe1/-/blob/master/LICENSE?ref_type=heads)
 
 
 

@@ -1,0 +1,14 @@
+
+
+It's a dataset describing marriage rates across German states from 1990 to 2023. 
+
+Interesting questions: 
+
+How has the number of marriages developed from 1990-2023?
+
+In which year was the number of marriages the highest and in which year was it the lowest?
+
+Is marriage more common in the east or in the west of Germany?
+
+Were there more divorces or marriages in this period of time?
+
